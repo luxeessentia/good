@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cart</title><link rel="stylesheet" href="/assets/style.css"></head><body><div class="app"><aside class="sidebar"><div class="brand">Luxe Essentials</div></aside><header><button class="hamburger">☰</button></header><main><h2>Your Cart</h2><div class="cart-wrap"><div id="cart-items"></div><div style="display:flex;justify-content:flex-end;margin-top:12px"><strong>Subtotal: <span id="subtotal">$0.00</span></strong></div><button id="checkout-button" class="btn" style="margin-top:12px">Checkout with Stripe</button></div></main><footer>📦 FREE STANDARD SHIPPING ...</footer></div><script type="module" src="/assets/site.js"></script></body></html>
+'
+
+# -----------------------
+# Product pages (samples) - products/*.html
+# -----------------------
+$productTemplate = @'
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRODUCT_TITLE - Luxe Essentials</title><link rel="stylesheet" href="/assets/style.css"></head><body>
+<div class="app"><aside class="sidebar"><div class="brand">Luxe Essentials</div></aside><header><button class="hamburger">☰</button></header><main>
+  <div class="product-page" data-id="PRODUCT_ID" data-name="PRODUCT_TITLE" data-price="PRODUCT_PRICE_RAW">
+    <div class="product-gallery"><img src="/assets/placeholder.svg" alt=""><img src="/assets/placeholder.svg" alt=""></div>
+    <div>
+      <h2>PRODUCT_TITLE</h2>
+      <div class="price">PRODUCT_PRICE</div>
+      <p>PRODUCT_DESC</p>
+      <div class="options">
+        <label>Color</label><select><option>Black</option><option>Beige</option><option>Plum</option></select>
+        <label>Size</label><select><option>Small</option><option>Medium</option><option>Large</option></select>
+      </div>
+      <div style="margin-top:12px">
+        <button class="btn" data-add="PRODUCT_ID">Add to Cart</button>
+        <button class="btn wishlist">♥ Wishlist</button>
+      </div>
+    </div>
+  </div>
+</main><footer>📦 FREE STANDARD SHIPPING ...</footer></div><script type="module" src="/assets/site.js"></script></body></html>
